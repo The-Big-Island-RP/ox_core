@@ -35,7 +35,7 @@
     "@citizenfx/client": "latest",
     "@citizenfx/server": "latest",
     "@types/node": "^20.14.10",
-    "esbuild": "^0.20.2",
+    "esbuild": "^0.28.1",
     "prettier": "^3.3.3",
     "tsc-alias": "^1.8.10",
     "typescript": "^5.5.3"
